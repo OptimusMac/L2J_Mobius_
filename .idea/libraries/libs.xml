@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="libs">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/L2J_Mobius_Essence_8.1_HighElves/dist/libs" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/L2J_Mobius_Essence_8.1_HighElves/dist/libs" />
+    </SOURCES>
+    <jarDirectory url="file://$PROJECT_DIR$/L2J_Mobius_Essence_8.1_HighElves/dist/libs" recursive="false" />
+    <jarDirectory url="file://$PROJECT_DIR$/L2J_Mobius_Essence_8.1_HighElves/dist/libs" recursive="false" type="SOURCES" />
+  </library>
+</component>
